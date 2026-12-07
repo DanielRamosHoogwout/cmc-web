@@ -34,7 +34,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 .container {
   width: min(1120px, 92%);
@@ -245,6 +245,11 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
   /* logo azul marino → blanco */
   filter: brightness(0) invert(1);
 }
+
+/* h1 = eslogan + línea de servicios */
+.hero__heading { font-size: inherit; font-weight: inherit; }
+.hero__title,
+.hero__tags { display: block; }
 
 .hero__title {
   font-family: var(--font-head);
