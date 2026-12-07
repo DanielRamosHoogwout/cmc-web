@@ -93,7 +93,7 @@ nuevo con el CSS viejo (pasó: iconos SVG gigantes y fotos sin maquetar).
 - **Móvil / WhatsApp:** 652 220 988 (enlaces `wa.me/34652220988`)
 - **Instagram:** [@centromelanicosta](https://www.instagram.com/centromelanicosta)
 - **Doctoralia:** [perfil de Melani Costa Schmid](https://www.doctoralia.es/melani-costa-schmid/fisioterapeuta/palma-de-mallorca)
-- **Dominio previsto:** www.centromelanicosta.com
+- **Dominio:** centromelanicosta.com (sin www; www redirige aquí)
 
 Estos datos están también en el bloque JSON-LD (`schema.org/Physiotherapy`) del
 `<head>` de `index.html`, que ayuda a Google a mostrar ficha, horario y dirección
